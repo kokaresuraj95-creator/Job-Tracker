@@ -1,6 +1,13 @@
 # JobTracker Pro — Full Stack Job Application Tracker
 
-A full-stack Job Application Tracker built with **React (Vite)**, **Django REST Framework**, and **SQLite**, featuring real-time job search via the **Adzuna API** and **Google Calendar OAuth 2.0** integration for scheduling interviews with reminders.
+A full-stack Job Application Tracker built with **React (Vite)**, **Django REST Framework**, and **PostgreSQL / SQLite**, featuring real-time job search via the **Adzuna API** and **Google Calendar OAuth 2.0** integration for scheduling interviews with reminders.
+
+## Live Demo
+
+- **Website:** https://job-tracker-frontend-i42t.onrender.com
+- **API:** https://job-tracker-backend-ewbc.onrender.com
+
+*(Note: Hosted on Render free tier, so the first request may take 30–60 seconds to wake up.)*
 
 ## Features
 
