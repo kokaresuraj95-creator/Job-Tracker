@@ -42,7 +42,7 @@ import {
 } from "lucide-react";
 import "./App.css";
 
-const API_URL = "http://localhost:8000";
+const API_URL = import.meta.env.VITE_API_URL || "http://localhost:8000";
 
 const STATUSES = ["Wishlist", "Saved", "Applied", "Interview", "Selected", "Rejected"];
 
@@ -2267,9 +2267,8 @@ function App() {
             <div className="google-connect-bar">
               <div className="google-connect-info">
                 <div
-                  className={`google-icon-box ${
-                    googleStatus.connected ? "connected" : ""
-                  }`}
+                  className={`google-icon-box ${googleStatus.connected ? "connected" : ""
+                    }`}
                 >
                   <CalendarClock size={22} />
                 </div>
@@ -2352,9 +2351,8 @@ function App() {
                         </span>
                       </div>
                       <span
-                        className={`reminder-countdown ${
-                          rem.is_urgent ? "urgent" : ""
-                        }`}
+                        className={`reminder-countdown ${rem.is_urgent ? "urgent" : ""
+                          }`}
                       >
                         {formatCountdown(rem.minutes_until)}
                       </span>

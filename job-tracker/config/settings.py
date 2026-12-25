@@ -130,23 +130,35 @@ STATICFILES_STORAGE = (
 DEFAULT_AUTO_FIELD = "django.db.models.BigAutoField"
 
 
+FRONTEND_URL = os.getenv("FRONTEND_URL", "http://localhost:5173").rstrip("/")
+
 CORS_ALLOWED_ORIGINS = [
-    "http://localhost:5173",
-    "http://localhost:5177",
+    origin
+    for origin in dict.fromkeys([
+        "http://localhost:5173",
+        "http://localhost:5177",
+        FRONTEND_URL,
+    ])
+    if origin
 ]
 
 CORS_ALLOW_CREDENTIALS = True
 
 
 CSRF_TRUSTED_ORIGINS = [
-    "http://localhost:5173",
-    "http://localhost:5177",
+    origin
+    for origin in dict.fromkeys([
+        "http://localhost:5173",
+        "http://localhost:5177",
+        FRONTEND_URL,
+    ])
+    if origin
 ]
 
 
-SESSION_COOKIE_SAMESITE = "Lax"
+SESSION_COOKIE_SAMESITE = "Lax" if DEBUG else "None"
 
-SESSION_COOKIE_SECURE = False
+SESSION_COOKIE_SECURE = not DEBUG
 
 
 ADZUNA_APP_ID = os.getenv("ADZUNA_APP_ID")
@@ -164,5 +176,3 @@ GOOGLE_REDIRECT_URI = os.getenv(
     "GOOGLE_REDIRECT_URI",
     "http://localhost:8000/calendar/google/callback/",
 )
-
-FRONTEND_URL = os.getenv("FRONTEND_URL", "http://localhost:5173")
