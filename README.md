@@ -10,6 +10,23 @@ A full-stack Job Application Tracker built with **React (Vite)**, **Django REST 
 - **Explore Jobs (Adzuna API):** Search real job openings by **job title, skills, and location** with formatted salary info, pagination, **Apply Now** links to the original posting, and one-click **Save Job** (defaults to **`Wishlist`**).
 - **Google Calendar Integration:** Connect your Google account via **Google OAuth 2.0**, schedule interviews linked to tracked jobs, automatically sync events with **popup + email reminders** to Google Calendar, view upcoming interview countdown reminders, and delete synced events cleanly.
 
+## Screenshots
+
+### Sign In
+![Sign In](screenshots/Screenshot%202026-12-25%20230745.png)
+
+### Create Account
+![Create Account](screenshots/Screenshot%202026-12-25%20230811.png)
+
+### Dashboard
+![Dashboard](screenshots/Screenshot%202026-12-25%20230850.png)
+
+### Explore Jobs (Adzuna API)
+![Explore Jobs](screenshots/Screenshot%202026-12-25%20230926.png)
+
+### Interview Calendar (Google Calendar OAuth)
+![Interview Calendar](screenshots/Screenshot%202026-12-25%20230955.png)
+
 ## Tech Stack
 
 - **Frontend:** React 19, Vite, JavaScript, CSS, Lucide Icons
@@ -36,6 +53,7 @@ job-tracker-full-stack/
 │   │   └── index.css
 │   ├── index.html
 │   └── package.json
+├── screenshots/                # Application screenshots
 ├── .gitignore
 └── README.md
 ```
